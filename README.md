@@ -81,39 +81,57 @@ Telegram: @tracetheleakofficial
 
 ---
 
-<h2 align="center">💻 Tech Stack</h2>
+
+<h2 align="center">💻 Stack tecnologico</h2>
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,bash,c&theme=dark"/>
+</p>
+
+<h3 align="center">Cybersecurity & Networking</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,kali,docker&theme=dark"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+</p>
+
+<h3 align="center">Development & Infrastructure</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark"/>
+</p>
+
+<h3 align="center">Databases & Backend</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,fastapi&theme=dark"/>
+</p>
+
+---
+
+
+<h2 align="center">📊 Statistiche GitHub</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,docker,git,github,vscode,html,css,c,aws&theme=dark"/>
+<!-- GitHub Stats -->
+<img width="70%" src="https://github-readme-stats.vercel.app/api?username=tracetheleak-securityofficial&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&title_color=39ff14&icon_color=39ff14&text_color=ffffff&bg_color=0d1117"/>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=terraform,redis,kubernetes,linux,bash,gitlab,gcp&theme=dark"/>
+<!-- Public Repositories -->
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftracetheleak-securityofficial&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=39ff14&logo=github&logoColor=white"/>
 
 </div>
 
 ---
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=pga-creator&show_icons=true&theme=github_dark&hide_border=true" width="75%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=pga-creator&theme=github-dark-blue&hide_border=true" width="75%"/>
-
-</div>
-
----
-
-<h2 align="center">📈 Activity Graph</h2>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pga-creator&theme=github-compact&bg_color=0d0d16&color=ffffff&line=539bf5&point=ffffff&hide_border=true&area=true" width="100%"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tracetheleak-securityofficial&theme=github-compact&bg_color=0d1117&color=ffffff&line=39ff14&point=39ff14&hide_border=true"/>
 
 </div>
 
