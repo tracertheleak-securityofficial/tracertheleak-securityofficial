@@ -65,16 +65,16 @@ Telegram: @tracetheleakofficial
 
 <div align="center">
 
-<a href="[https://github.com/pga-creator](https://x.com/TracetheleakS)">
+<a href="https://x.com/TracetheleakS">
 <img src="https://img.shields.io/badge/TWITTER-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/>
 </a>
 
-<a href="https://linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.reddit.com/u/tracerleaksecurity/s/AhUFGybSne">
+<img src="https://img.shields.io/badge/REDDIT-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://t.me/tracetheleakofficial">
+<img src="https://img.shields.io/badge/TELEGRAM-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
 </a>
 
 </div>
