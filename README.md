@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/a706c273-ed78-4891-84d8-53b736af85a4" />
+<img width="1500" height="500" alt="image" src="https://github.com/user-attachments/assets/bbcfd877-5704-431e-9226-021387e78ed1" />
+
 
 
 # Tracertheleak-sceurity
